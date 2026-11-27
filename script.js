@@ -4,8 +4,8 @@ const otterTechContent = {
     branding: {
         titlePart1: "Otter",
         titlePart2: "Tech",
-        slogan: "Soluciones informáticas aún cuando las aguas son dificiles",
-        story: "Las nutrias marinas se toman de la mano para que la corriente no las lleve, en <strong>OtterTech</strong> nos aseguramos de que nuestros clientes nunca queden atrás. Cuidamos tus equipos con la confianza y el compromiso que te merecés."
+        slogan: "Soluciones informáticas",
+        story: "Reparación de PC y Notebook - Redes Informáticas - Asesoramiento en Hardware y Software"
     },
     
     // Configuración de Canales de Contacto
@@ -30,7 +30,7 @@ const otterTechContent = {
         },
         {
             titulo: "⚙️ Servicio Ocean",
-            descripcion: "Asesoramiento, armado de PCs a medida y cambio de componentes de hardware (discos SSD, memoria RAM) para revivir o renovar tu equipo."
+            descripcion: "Asesoramiento, armado de PCs a medida y cambio de componentes de hardware (discos SSD/M2, memoria RAM) para revivir o renovar tu equipo."
         }
     ]
 };
